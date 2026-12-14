@@ -1,4 +1,9 @@
 # APLPi/microbit
+
+> [!WARNING]
+> **This repository was archived on 14 December 2026.** It is read-only, and no longer maintained or supported.
+> 
+
 This repository contains tools for using the micro:bit with Dyalog APL
 on the Raspberry Pi, with focus on MicroPython. Morten Kromberg is blogging about his experiences with this technology on the [Dyalog Blog.](http://www.dyalog.com/blog/2017/01/raspberry-apl-pi-and-python-on-the-microbit-2/)
 
